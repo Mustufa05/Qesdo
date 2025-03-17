@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "357894655808",
+    "project_id": "qesdo-38a30",
+    "storage_bucket": "qesdo-38a30.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:357894655808:android:09af383bdddf32438cb4a5",
+        "android_client_info": {
+          "package_name": "com.qesdo"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAD8Vqz8Pb1jTfgBk6mJ74T2fChXDqnX1Y"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

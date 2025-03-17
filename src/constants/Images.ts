@@ -1,0 +1,180 @@
+import {ImageSourcePropType} from 'react-native';
+
+export default {
+  //icons///////
+  MainLogo: require('../assets/icons/MainLogo.png'),
+  Arrowback: require('../assets/icons/Arrowback.png'),
+  email: require('../assets/icons/email.png'),
+  eye: require('../assets/icons/eye.png'),
+  myevents: require('../assets/icons/myevents.png'),
+  Password: require('../assets/icons/Password.png'),
+  Check: require('../assets/icons/Check.png'),
+  user: require('../assets/icons/user.png'),
+  Downarrow: require('../assets/icons/Downarrow.png'),
+  CheckBox: require('../assets/icons/CheckBox.png'),
+  eye_close: require('../assets/icons/eye_close.png'),
+  Map: require('../assets/icons/Map.png'),
+  MapFill: require('../assets/icons/MapFill.png'),
+  Home: require('../assets/icons/Home.png'),
+  HomeFill: require('../assets/icons/HomeFill.png'),
+  Explore: require('../assets/icons/Explore.png'),
+  ExploreFill: require('../assets/icons/ExploreFill.png'),
+  Profile: require('../assets/icons/Profile.png'),
+  ProfileFill: require('../assets/icons/ProfileFill.png'),
+  Message: require('../assets/icons/Message.png'),
+  MessageFill: require('../assets/icons/MessageFill.png'),
+  DP: require('../assets/icons/DP.png'),
+  Img1: require('../assets/icons/Img1.png'),
+  Img2: require('../assets/icons/Img2.png'),
+  location: require('../assets/icons/location.png'),
+  notification: require('../assets/icons/notification.png'),
+  search: require('../assets/icons/search.png'),
+  team: require('../assets/icons/team.png'),
+  time: require('../assets/icons/time.png'),
+  Dote: require('../assets/icons/Dote.png'),
+  Settings: require('../assets/icons/Settings.png'),
+  Right: require('../assets/icons/Right.png'),
+  logout: require('../assets/icons/logout.png'),
+  customer: require('../assets/icons/customer.png'),
+  memories: require('../assets/icons/memories.png'),
+  calender: require('../assets/icons/calender.png'),
+  notificationon: require('../assets/icons/notificationon.png'),
+  fluentperson: require('../assets/icons/fluentperson.png'),
+  Daterange: require('../assets/icons/Daterange.png'),
+  distance: require('../assets/icons/distance.png'),
+  locationfill: require('../assets/icons/locationfill.png'),
+  notificationvlack: require('../assets/icons/notificationvlack.png'),
+  sound: require('../assets/icons/sound.png'),
+  vibrate: require('../assets/icons/vibrate.png'),
+  chat: require('../assets/icons/chat.png'),
+  On: require('../assets/icons/On.png'),
+  off: require('../assets/icons/off.png'),
+  User1: require('../assets/icons/User1.png'),
+  User3: require('../assets/icons/User3.png'),
+  User2: require('../assets/icons/User2.png'),
+  more: require('../assets/icons/more.png'),
+  Send: require('../assets/icons/Send.png'),
+  Sendimg: require('../assets/icons/Sendimg.png'),
+  Leave: require('../assets/icons/Leave.png'),
+  Block: require('../assets/icons/Block.png'),
+  Report: require('../assets/icons/Report.png'),
+  Cameraa: require('../assets/icons/Cameraa.png'),
+  Locationon: require('../assets/icons/Locationon.png'),
+  Upload: require('../assets/icons/Upload.png'),
+  gallery: require('../assets/icons/gallery.png'),
+  Camera: require('../assets/icons/Camera.png'),
+  UP: require('../assets/icons/UP.png'),
+  
+
+
+  //images////
+  MapImg: require('../assets/images/MapImg.png'),
+  UserDP: require('../assets/images/UserDP.png'),
+  Google: require('../assets/images/Google.png'),
+  FB: require('../assets/images/FB.png'),
+  X: require('../assets/images/X.png'),
+  Apple: require('../assets/images/Apple.png'),
+  Header: require('../assets/images/Header.png'),
+  Amusement: require('../assets/images/Amusement.png'),
+  artActivity: require('../assets/images/artActivity.png'),
+  Badminton: require('../assets/images/Badminton.png'),
+  Bar: require('../assets/images/Bar.png'),
+  Barbecue: require('../assets/images/Barbecue.png'),
+  Baseball: require('../assets/images/Baseball.png'),
+  Basketball: require('../assets/images/Basketball.png'),
+  Bioscope: require('../assets/images/Bioscope.png'),
+  Boardgames: require('../assets/images/Boardgames.png'),
+  Bowl: require('../assets/images/Bowl.png'),
+  Boxing: require('../assets/images/Boxing.png'),
+  Breakfast: require('../assets/images/Breakfast.png'),
+  Brunch: require('../assets/images/Brunch.png'),
+  Cards: require('../assets/images/Cards.png'),
+  Casino: require('../assets/images/Casino.png'),
+  Church: require('../assets/images/Church.png'),
+  Club: require('../assets/images/Club.png'),
+  Concert: require('../assets/images/Concert.png'),
+  Cruise: require('../assets/images/Cruise.png'),
+  Damn: require('../assets/images/Damn.png'),
+  Dancing: require('../assets/images/Dancing.png'),
+  Dinner: require('../assets/images/Dinner.png'),
+  drinks: require('../assets/images/drinks.png'),
+  Eatingtogether: require('../assets/images/Eatingtogether.png'),
+  Escaperoom: require('../assets/images/Escaperoom.png'),
+  Festival: require('../assets/images/Festival.png'),
+  Fitness: require('../assets/images/Fitness.png'),
+  fletsport: require('../assets/images/fletsport.png'),
+  Football: require('../assets/images/Football.png'),
+  Gaming: require('../assets/images/Gaming.png'),
+  Gourmet: require('../assets/images/Gourmet.png'),
+  Handball: require('../assets/images/Handball.png'),
+  Highttea: require('../assets/images/Highttea.png'),
+  Hockey: require('../assets/images/Hockey.png'),
+  Karaoke: require('../assets/images/Karaoke.png'),
+  Lasergaming: require('../assets/images/Lasergaming.png'),
+  Library: require('../assets/images/Library.png'),
+  Lunch: require('../assets/images/Lunch.png'),
+  MakingMusic: require('../assets/images/MakingMusic.png'),
+  MiniGolf: require('../assets/images/MiniGolf.png'),
+  Mindgames: require('../assets/images/Mindgames.png'),
+  Mosque: require('../assets/images/Mosque.png'),
+  Museums: require('../assets/images/Museums.png'),
+  Musical: require('../assets/images/Musical.png'),
+  Party: require('../assets/images/Party.png'),
+  Pedal: require('../assets/images/Pedal.png'),
+  Picnic: require('../assets/images/Picnic.png'),
+  Restaurant: require('../assets/images/Restaurant.png'),
+  Roelen: require('../assets/images/Roelen.png'),
+  Run: require('../assets/images/Run.png'),
+  Scholarship: require('../assets/images/Scholarship.png'),
+  Shuffle: require('../assets/images/Shuffle.png'),
+  Skate: require('../assets/images/Skate.png'),
+  Skating: require('../assets/images/Skating.png'),
+  Softball: require('../assets/images/Softball.png'),
+  SpaDay: require('../assets/images/SpaDay.png'),
+  Squash: require('../assets/images/Squash.png'),
+  Strand: require('../assets/images/Strand.png'),
+  Swimming: require('../assets/images/Swimming.png'),
+  Synagogue: require('../assets/images/Synagogue.png'),
+  Tabletennis: require('../assets/images/Tabletennis.png'),
+  tablefootball: require('../assets/images/tablefootball.png'),
+  Tennis: require('../assets/images/Tennis.png'),
+  TheGolf: require('../assets/images/TheGolf.png'),
+  ThePool: require('../assets/images/ThePool.png'),
+  Theater: require('../assets/images/Theater.png'),
+  Trefbal: require('../assets/images/Trefbal.png'),
+  Volleyball: require('../assets/images/Volleyball.png'),
+  Walkingthedog: require('../assets/images/Walkingthedog.png'),
+  Walking: require('../assets/images/Walking.png'),
+  Watersport: require('../assets/images/Watersport.png'),
+  WorkoutTogether: require('../assets/images/WorkoutTogether.png'),
+  Zoo: require('../assets/images/Zoo.png'),
+  Zumba: require('../assets/images/Zumba.png'),
+  Yoga: require('../assets/images/Yoga.png'),
+  BGIMage: require('../assets/images/BGIMage.png'),
+};
+
+// export const CardBrand = (item: string): ImageSourcePropType => {
+//   let image: ImageSourcePropType;
+//   if (item?.toLowerCase()?.replace(/\s+/g, '')?.includes('visa')) {
+//     image = require('../assets/images/cardBrands/visa.png');
+//   } else if (item?.toLowerCase()?.replace(/\s+/g, '')?.includes('diners')) {
+//     image = require('../assets/images/cardBrands/dinnerclub.png');
+//   } else if (item?.toLowerCase()?.replace(/\s+/g, '')?.includes('mastercard')) {
+//     image = require('../assets/images/cardBrands/mastercard.png');
+//   } else if (item?.toLowerCase()?.replace(/\s+/g, '')?.includes('mastercard')) {
+//     image = require('../assets/images/cardBrands/mastercard.png');
+//   } else if (
+//     item?.toLowerCase()?.replace(/\s+/g, '')?.includes('americanexpress')
+//   ) {
+//     image = require('../assets/images/cardBrands/americanexpress.png');
+//   } else if (item?.toLowerCase()?.replace(/\s+/g, '')?.includes('discover')) {
+//     image = require('../assets/images/cardBrands/discover.png');
+//   } else if (item?.toLowerCase()?.replace(/\s+/g, '')?.includes('jcb')) {
+//     image = require('../assets/images/cardBrands/jcb.png');
+//   } else if (item?.toLowerCase()?.replace(/\s+/g, '')?.includes('unionpay')) {
+//     image = require('../assets/images/cardBrands/unionpay.png');
+//   } else {
+//     image = require('../assets/images/cardBrands/visa.png');
+//   }
+//   return image;
+// };
